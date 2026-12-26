@@ -1,1 +1,1 @@
-new encryption method system and decryption fix
+V1.03 mostantol kék fényben villágit Szabadon és Szeretetben💞💖
